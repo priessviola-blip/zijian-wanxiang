@@ -3,3 +3,29 @@
 .app-icon{aspect-ratio:1;object-fit:cover;object-view-box:inset(16.6667%)}
 
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.cards article{border-top:1px solid var(--line);padding-top:12px}.cards img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:7px;margin-bottom:12px}.cards h3{font-size:23px}.cards p{color:var(--muted)}.art img{aspect-ratio:1;object-fit:cover}.hero h1{letter-spacing:-.04em}.hero h1 span{color:#b44225}.eyebrow{color:#983a25}@media(max-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}body{font-family:Plex,ui-monospace,monospace}.eyebrow,.hero h1 span{color:#303030}.gallery,.download{border-top:1px solid var(--line)}.cards article{background:#efefed;border:1px solid #c6c6c3;padding:12px}.cards img,.screen-nav img{filter:grayscale(1) contrast(1.2)}.cards img{border-radius:0}.cards h3,.features h3,.download h2,.gallery h2{font-family:inherit;font-weight:800}.download details{border-top:1px solid var(--line);padding-top:12px}.button,.small{border-radius:0}.screen .signal img{object-position:center}.screen-nav img{object-view-box:inset(16%)}.screen .speech{min-width:150px}
+/* Lucky Box app palette */
+:root{--paper:#fbf7f1;--ink:#2b211e;--muted:#685b55;--red:#883e24;--line:#eadbd0;--lucky-orange:#ff9458;--lucky-orange-hover:#ffad7c;--lucky-purple:#644897}
+body .screen{background:#f8efe5;color:var(--ink)}
+body .screen .pixel{color:#964528}
+body .screen .intro{color:var(--muted)}
+body .screen .black,.button{background:var(--lucky-orange);color:#301a11}
+body .screen .black:hover,.button:hover{background:var(--lucky-orange-hover);color:#301a11}
+body .screen .speech{background:#f4eafd;box-shadow:2px 0 #7658a2,-2px 0 #7658a2,0 2px #7658a2,0 -2px #7658a2;color:#472d6f}
+body .screen .speech:hover{background:#faf4ff}
+body .screen .speech:active{background:#eadcf8}
+body .screen .speech::after{border-top-color:#7658a2;border-left-color:#7658a2}
+body .screen .speech span{background:#7658a2}
+body .screen .signal:not([data-layout]) img,body .screen .signal[data-layout] img{filter:saturate(.77) contrast(1.05)}
+body .screen .signal::after{background:repeating-linear-gradient(0deg,rgba(248,239,229,.62) 0 1px,transparent 1px 4px)}
+body .screen .signal .spark{color:#fff4df;text-shadow:0 0 15px #a88bea}
+.screen-nav img,.cards img{filter:saturate(.84)}
+.eyebrow{color:#883e24}
+.cards article{background:#fff5eb;border-color:#eed9c7}
+.cards article:nth-child(even){background:#f7effc;border-color:#e7d9f1}
+.cards article:nth-child(even) h3{color:#503471}
+.features{background:#f2e9fa;color:#38294b}
+.features .eyebrow{color:#593982}
+.columns article{border-top-color:#c9b4dc}
+.columns p{color:#574963}
+:focus-visible{outline-color:var(--lucky-purple)}
+@media(max-width:720px){body .screen-nav button,body .screen-nav nav{background:#51386d;color:#fff8ff}}
